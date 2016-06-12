@@ -7,6 +7,15 @@
 | lo | System > Log Out |
 | sd | System > Shut Down |
 | def | Dictionary |
+| ss | スクリーンセーバー起動 |
+| trash | ゴミ箱表示 |
+| et | ゴミ箱空にする |
+| quitall | 全てのアプリケーションを終了する |
+| eject | メディアの取り出し |
+| ejectall | 全てのエディアの取り出し |
+
+
+
 
 ・Default Results > Extras > All  
 ・File Search > Don't Show > Emails, Bookmarks, Contacts, Histroy, Calendar  
