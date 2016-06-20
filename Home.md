@@ -40,3 +40,5 @@ http://amattn.com/p/better_apps_clang_weverything_or_wall_is_a_lie.html
 http://stackoverflow.com/questions/35233564/how-to-find-unused-code-in-xcode-7  
 
 http://natsuapps.com/note/2013/05/warning-types.html  
+
+⌘+8（吹き出し）で一連のビルドログ見られる  
