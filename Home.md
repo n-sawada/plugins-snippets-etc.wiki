@@ -42,3 +42,6 @@ http://stackoverflow.com/questions/35233564/how-to-find-unused-code-in-xcode-7
 http://natsuapps.com/note/2013/05/warning-types.html  
 
 ⌘+8（吹き出し）で一連のビルドログ見られる  
+
+Objective-C のコードレビューチェックリスト  
+http://qiita.com/uasi/items/61dc9df0013c5c65822e  
