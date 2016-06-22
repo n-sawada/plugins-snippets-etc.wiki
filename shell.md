@@ -21,7 +21,7 @@ ZIPFILE=`ls *.zip`
 
 mkdir $SPLIT
 
-split -b 2k $ZIPFILE $SPLIT/xxx
+split -b 2m $ZIPFILE $SPLIT/Sample
 
 SPLITFILES=$(ls -R $SPLIT)
 SPLITFILESCOUNT=$(ls -R $SPLIT | wc -l)
