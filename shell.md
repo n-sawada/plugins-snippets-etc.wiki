@@ -15,7 +15,8 @@ echo `basename $0`
 echo $script_dir_path
 echo "TESTEND"
 cd $CURRENT
-zip -r "$1" $1
+#zip -r "$1" $1
+ditto -c -k --sequesterRsrc --keepParent $1  "$1".zip
 
 ZIPFILE=`ls *.zip`
 
