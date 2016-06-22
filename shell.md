@@ -30,7 +30,7 @@ FILESARRAY=""
 
 cd $SPLIT
 for file in $SPLITFILES; do
-		FILESARRAY="$FILESARRAY""${file} "
+        FILESARRAY="$FILESARRAY""${file} "
 done
 
 echo $FILESARRAY
@@ -42,8 +42,8 @@ open -a MacZip4Win $SPLITFILES
 
 while [ $SPLITFILESCOUNT -ne `ls -R *.zip | wc -l` ]
 do
-	echo "Splitting..."
-	sleep 1
+    echo "Splitting..."
+    sleep 1
 done
 
 echo "YES"
@@ -52,7 +52,8 @@ ls | grep -v 'zip' | xargs rm -f
 
 echo $script_dir_path"/CheckBuild"
 
-mkdir ../CheckBuild | chmod 777 $script_dir_path"/CheckBuild"
+# mkdir ../CheckBuild | chmod 777 $script_dir_path"/CheckBuild"
+mkdir ../CheckBuild
 
 echo $CURRENT"/CheckBuild"
 echo `pwd`
@@ -63,7 +64,7 @@ echo `pwd`
 
 ZIPFILES=$(ls -R)
 for file in $ZIPFILES; do
-	cp -p $file ../CheckBuild
+    cp -p $file ../CheckBuild
 done
 
 echo "NO"
@@ -78,20 +79,26 @@ echo "PWD_END"
 
 for zipfile in `ls -R`;
 do
-	echo "Unzipping..."
-	# unzip -P "test" $script_dir_path/"/CheckBuild"/$zipfile -d $script_dir_path"/CheckBuild"
-	unzip -P "test" $zipfile -d ../CheckBuild
-	echo "OK"
+    echo "Unzipping..."
+    # unzip -P "test" $script_dir_path/"/CheckBuild"/$zipfile -d $script_dir_path"/CheckBuild"
+    unzip -P "test" $zipfile -d ../CheckBuild
+    echo "OK"
 done
 
 echo "jagger"
 
 
-ls | grep -v 'zip' | xargs -J% cat > TestApp
+ls | grep -v 'zip' | xargs -J% cat >> TestApp.zip
 
-# まとめて別ディレクトリへzipファイル移動
+unzip TestApp.zip
+cd TabletPortalApp
 
-# zip解凍、アーカイブでパスワードつける
+echo `pwd`
+echo "TORI"
+xcodebuild -scheme TabletPortalforBK build
+
+echo "Build OK?"
+
 
 # 
 
