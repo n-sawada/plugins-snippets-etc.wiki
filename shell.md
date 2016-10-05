@@ -1,3 +1,8 @@
+### 処理内容
+##### ・プロジェクトファイルパスワード付zip分割
+##### ・分割zip解凍結合
+##### ・結合したファイルのビルド
+
 ```
 #!/bin/bash
 set -e
@@ -96,7 +101,7 @@ cd TabletPortalApp
 
 echo `pwd`
 echo "TORI"
-xcodebuild -scheme TabletPortalforBK build
+xcodebuild -scheme {AppName} build
 
 echo "Build OK?"
 
